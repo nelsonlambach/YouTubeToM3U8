@@ -101,3 +101,6 @@ https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1706540641/ei/A
 
 #EXTINF:-1 tvg-id="ShibuyaScramble.yt" tvg-name="渋谷スクランブル交差点 Shibuya Scramble Crossing Live Camera" group-title="Live", 渋谷スクランブル交差点 Shibuya Scramble Crossing Live Camera
 https://www.youtube.com/watch?v=1oh9IEwBbFY
+
+#EXTINF:-1 tvg-id="TodoNoticias.yt" tvg-name="TN TodoNoticias" group-title="Argentina", TN - TodoNoticias
+https://www.youtube.com/watch?v=cb12KmMMDJA
